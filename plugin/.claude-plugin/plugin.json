@@ -1,0 +1,16 @@
+{
+  "name": "idml-translation-precheck",
+  "displayName": "IDML Translation Precheck",
+  "version": "1.0.0",
+  "description": "Check an InDesign IDML file before translation. Lists text that a translation tool may drop or show by mistake.",
+  "author": {
+    "name": "Linguist Coder",
+    "url": "https://www.linguist-coder.com/"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/linguist-coder/idml-precheck",
+  "repository": "https://github.com/linguist-coder/idml-precheck",
+  "documentationUrl": "https://www.linguist-coder.com/2026/11/missing-or-extra-text-idml-translation.html",
+  "supportUrl": "https://github.com/linguist-coder/idml-precheck/issues",
+  "keywords": ["indesign", "idml", "translation", "localization", "dtp"]
+}
