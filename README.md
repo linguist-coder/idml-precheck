@@ -23,6 +23,16 @@ What each entry means, and what to do about it:
 
 Download `idml_precheck.py` from the [latest release](https://github.com/linguist-coder/idml-precheck/releases/latest).
 
+## Use it in Claude Code
+
+The same checker is available as a Claude Code plugin. Claude runs the script and explains what to decide about each item. In Claude Code, type:
+
+```
+/plugin install idml-translation-precheck --marketplace linguist-coder/idml-precheck
+```
+
+Then ask: "Check brochure.idml before I send it to the translator." The report quotes text from the file, so Claude sees those quotes. Details are in the [plugin README](plugin/README.md).
+
 ## Test results
 
 49 IDML files, built with scripts in InDesign 21.6 on Windows. All of them went through the script and Okapi Tikal 1.48 (default settings). A dash in the Redokun column means the file was not uploaded there. Most files include a baseline paragraph. The table reports what happened to the text under test.

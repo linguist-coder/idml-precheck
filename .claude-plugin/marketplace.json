@@ -1,0 +1,15 @@
+{
+  "name": "linguist-coder",
+  "owner": {
+    "name": "Linguist Coder",
+    "url": "https://www.linguist-coder.com/"
+  },
+  "description": "Tools for InDesign translation work.",
+  "plugins": [
+    {
+      "name": "idml-translation-precheck",
+      "source": "./plugin",
+      "description": "Check an InDesign IDML file before translation. Lists text that a translation tool may drop or show by mistake."
+    }
+  ]
+}

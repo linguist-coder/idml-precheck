@@ -11,6 +11,14 @@ It looks for six things:
 - Tagged text that is not on any page
 - Hidden conditional text
 
+## Install
+
+In Claude Code, type:
+
+```
+/plugin install idml-translation-precheck --marketplace linguist-coder/idml-precheck
+```
+
 ## Examples
 
 Attach an IDML file or give its path, then ask:
