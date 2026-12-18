@@ -4,12 +4,28 @@
     "name": "Linguist Coder",
     "url": "https://www.linguist-coder.com/"
   },
-  "description": "Tools for InDesign translation work.",
+  "description": "Tools for InDesign and translation work.",
   "plugins": [
     {
       "name": "idml-translation-precheck",
       "source": "./plugin",
       "description": "Check an InDesign IDML file before translation. Lists text that a translation tool may drop or show by mistake."
+    },
+    {
+      "name": "indesign-document-checks",
+      "source": {
+        "source": "github",
+        "repo": "linguist-coder/indesign-document-checks"
+      },
+      "description": "Read-only checks on InDesign documents: heading numbering, table of contents, links, pasteboard and style settings, plus IDML export. Windows."
+    },
+    {
+      "name": "indesign-word-style-agent",
+      "source": {
+        "source": "github",
+        "repo": "linguist-coder/indesign-word-style-agent"
+      },
+      "description": "Claude applies your InDesign template's styles to a placed Word file and flags paragraphs for review. Windows."
     }
   ]
 }
